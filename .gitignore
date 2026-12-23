@@ -1,0 +1,17 @@
+# Build output (recreated by build.sh)
+/build/
+*.apk
+*.idsig
+*.class
+
+# Signing keys and local settings
+*.keystore
+*.jks
+local.properties
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
